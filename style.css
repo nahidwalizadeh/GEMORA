@@ -687,7 +687,7 @@ body{
     .header-search.active input{ width: 125px; }
     .logo { font-size: 28px;}
     .header .logo { margin-right: auto;  }
-    .header-action{display: flex; align-items: center; gap: 10px; flex-shrink: 0;  }
+    .header-actions{display: flex; align-items: center; gap: 10px; flex-shrink: 0;  }
     .header-btn {padding: 9px 13px; font-size: 10px; }
     /* HERO */
     .hero {min-height: 90vh; padding: 180px 6% 70px; }
@@ -715,8 +715,13 @@ body{
 }
 /* SMALL MOBILE PHONES */
 @media (max-width: 480px) {
-    .header { padding: 12px 4%; gap: 8px;}
+    .header { padding: 10px 4%; gap: 6px;}
+    .header-logo { font-size: 22px; }
+    .header-actions { gap: 7px; }
+    .header-search button { width: 36px; height: 36px; font-size: 22px; }
     .header-search input{ width: 120px; }
+    .header-search.active input{ width: 110px; }
+    .menu-toggle { width: 38px; height: 38px; font-size: 22px; }
     .logo { font-size: 23px;  }
     .navbar { gap: 13px; }
     .navbar a { font-size: 10px;}
@@ -734,6 +739,12 @@ body{
 }
 /* VERY SMALL PHONES */
 @media (max-width: 360px) {
+    .header { padding: 9px 3%; gap: 5px; }
+    .header-logo { font-size: 19px; }
+    .header-actions { gap: 5px; }
+    .header-search button { width: 33px; height: 33px; font-size: 20px; }
+    .menu-toggle { width: 35px; height: 35px; font-size: 20px; }
+    .header-search.active input{ width: 90px; }
     .navbar {gap: 9px;}
     .navbar a { font-size: 9px; }
     .emerald-images {grid-template-columns: 1fr; }
@@ -769,41 +780,164 @@ body{
     .footer .logo {  font-size: 28px; }
     .footer .copyright {  font-size: 11px; } }
 
-/* RESPONSIVE HEADER AND NAVBAR */
-@media (max-width:1000px){
-    .header .header-btn{justify-self: end; white-space: nowrap; }
+
+/* GEMORA FINAL RESPONSIVE HEADER */
+
+/* DESKTOP */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
+
+.header-actions {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+/* TABLET AND MOBILE */
 @media (max-width: 768px) {
-    .header { display: grid;  grid-template-columns: 1fr auto;  padding: 12px 5%; gap: 12px;  }
-    .header .logo {  justify-self: start; }
-    .header .header-btn { justify-self: end; white-space: nowrap;  }
-    .navbar { grid-column: 1 / -1;
-        order: initial;  width: 100%;  display: flex; justify-content: space-between;  align-items: center;  flex-wrap: nowrap;  gap: 8px; }
-    .navbar a {  font-size: 11px;  white-space: nowrap;  }
-}
-/* VERY SMALL SCREENS */
-@media (max-width: 360px) {
-    .header { padding: 10px 4%;  gap: 10px;  }
-    .header .logo {  font-size: 22px; }
-    .header .header-btn {  padding: 7px 8px;   font-size: 8px;}
-    .navbar { gap: 5px; }
-    .navbar a {  font-size: 9px;   }
-}
-@media (max-width: 768px) {
-    #collection,
-    #pricing,
-    #about,
-    #contact{
-        scroll-margin-top: 130px;
+
+    .header {
+        display: flex !important;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: nowrap;
+        width: 100%;
+        gap: 8px;
+        padding: 12px 5%;
+    }
+
+    .header .logo {
+        margin-right: auto;
+        flex-shrink: 0;
+    }
+
+    .navbar {
+        display: none !important;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 25px 0;
+        background-color: #101110;
+        border-top: 1px solid #C6A15B;
+        z-index: 1000;
+    }
+
+    .navbar.active {
+        display: flex !important;
+    }
+
+    .header-actions {
+        display: flex !important;
+        flex-direction: row-reverse !important;
+        align-items: center;
+        justify-content: flex-start;
+        flex-wrap: nowrap;
+        gap: 10px;
+        flex-shrink: 0;
+        width: auto;
+    }
+
+    .header-search {
+        display: flex;
+        align-items: center;
+        flex-shrink: 0;
+        margin: 0;
+    }
+
+    .header-search input {
+        width: 0 !important;
+    }
+
+    .header-search.active input {
+        width: 125px !important;
+    }
+
+    .header-search button {
+        width: 38px;
+        height: 38px;
+    }
+
+    .menu-toggle {
+        display: flex !important;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        width: 42px;
+        height: 42px;
+        padding: 0;
+        margin: 0;
     }
 }
-/* LANDSCAPE MODE - FIX SECTION HEADINGS */
-@media (max-width: 1000px) and (orientation: landscape) {
-    #collection,
-    #pricing,
-    #about,
-    #contact,
-    .gem-details {
-        scroll-margin-top: 130px;
+
+/* SMALL MOBILE */
+@media (max-width: 480px) {
+
+    .header {
+        padding: 10px 4%;
+        gap: 6px;
+    }
+
+    .header .logo {
+        font-size: 22px;
+    }
+
+    .header-actions {
+        gap: 7px;
+    }
+
+    .header-search button {
+        width: 36px;
+        height: 36px;
+    }
+
+    .menu-toggle {
+        width: 38px;
+        height: 38px;
+    }
+}
+
+/* VERY SMALL MOBILE */
+@media (max-width: 360px) {
+
+    .header {
+        padding: 9px 3%;
+        gap: 5px;
+    }
+
+    .header .logo {
+        font-size: 19px;
+    }
+
+    .header-actions {
+        gap: 5px;
+    }
+
+    .header-search button {
+        width: 33px;
+        height: 33px;
+    }
+
+    .menu-toggle {
+        width: 35px;
+        height: 35px;
+        font-size: 20px;
+    }
+
+    .header-search.active input {
+        width: 90px !important;
     }
 }
