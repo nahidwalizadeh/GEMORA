@@ -623,6 +623,84 @@ body{
     cursor: pointer;
 }
 
+/* GEMORA - PRICE CALCULATOR */
+
+.calculator {
+    padding: 100px 8%;
+    background: #101110;
+    text-align: center;
+}
+
+.calculator-content {
+    max-width: 600px;
+    margin: auto;
+    padding: 45px;
+    background: #191B19;
+    border: 1px solid #C6A15B;
+    border-radius: 12px;
+}
+
+.calculator-content h2 {
+    color: #C6A15B;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.calculator-content p {
+    color: #C4C1B8;
+    margin-bottom: 35px;
+    line-height: 1.7;
+}
+
+.calculator-content label {
+    display: block;
+    text-align: left;
+    color: #F2EBDD;
+    margin: 20px 0 10px;
+}
+
+.calculator-content select,
+.calculator-content input {
+    width: 100%;
+    padding: 14px;
+    background: #101110;
+    border: 1px solid #555;
+    border-radius: 5px;
+    color: #F2EBDD;
+    font-size: 15px;
+    outline: none;
+}
+
+.calculator-content select:focus,
+.calculator-content input:focus {
+    border-color: #C6A15B;
+}
+
+.calculator-content button {
+    margin-top: 30px;
+    padding: 14px 30px;
+    background: #C6A15B;
+    color: #101110;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.calculator-content button:hover {
+    background: #F2D18B;
+    transform: translateY(-3px);
+}
+
+#priceResult {
+    margin-top: 25px;
+    color: #C6A15B;
+    font-size: 20px;
+    font-weight: bold;
+}
+
 
 /* CONTACT FORM */
 .contact-form {
@@ -659,10 +737,6 @@ body{
     margin-top: 5px;
 }
 /* MOBILE HAMBURGER MENU */
-
-
-    
-
   /* GEMORA - COMPLETE RESPONSIVE DESIGN */
 /* TABLETS AND SMALL LAPTOPS */
 @media (max-width: 1000px) {

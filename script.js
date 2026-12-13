@@ -167,3 +167,38 @@ navLinks.forEach(function(link) {
     });
 
 });
+
+
+// GEMORA - GEMSTONE PRICE CALCULATOR
+
+const calculateBtn = document.getElementById("calculateBtn");
+
+calculateBtn.addEventListener("click", function() {
+
+    const gemType = document.getElementById("gemType").value;
+
+    const gemWeight = Number(document.getElementById("gemWeight").value);
+
+    const priceResult = document.getElementById("priceResult");
+
+    const prices = {
+        emerald: 800,
+        ruby: 1000,
+        sapphire: 700,
+        diamond: 2500
+    };
+
+    if (gemWeight <= 0 || isNaN(gemWeight)) {
+
+        priceResult.textContent = "Please enter a valid weight.";
+
+    } else {
+
+        const totalPrice = prices[gemType] * gemWeight;
+
+        priceResult.textContent =
+            "Estimated Price: $" + totalPrice.toLocaleString("en-US");
+
+    }
+
+});

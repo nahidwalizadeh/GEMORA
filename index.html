@@ -25,6 +25,7 @@
         <a href="#pricing">Prices</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
+        <a href="#calculator">Calculator</a>
     </nav>
 
     <!-- Header Actions -->
@@ -45,7 +46,6 @@
     </div>
 
 </header>
-
 
       <!-- herosection -->
       <section class="hero">
@@ -579,6 +579,51 @@
             </div>
         </div>
     </div>
+</section>
+
+<!-- Gemstone Price Calculator -->
+<section class="calculator" id="calculator">
+
+    <div class="calculator-content">
+
+        <h2>Gemstone Price Calculator</h2>
+
+        <p>
+            Discover the estimated value
+            of your precious gemstone.
+        </p>
+
+        <label for="gemType">Select Gemstone</label>
+
+        <select id="gemType">
+            <option value="emerald">Emerald</option>
+            <option value="ruby">Ruby</option>
+            <option value="diamond">Diamond</option>
+            <option value="lapislazuli">Lapis Lazuli</option>
+            <option value="tourmaline">Tourmaline</option>
+            <option value="kunzite">Kunzite</option>
+            <option value="aquamarine">Aquamarine</option>
+            <option value="peridot">Peridot</option>
+        </select>
+
+        <label for="gemWeight">Enter Weight (Carat)</label>
+
+        <input
+            type="number"
+            id="gemWeight"
+            placeholder="Enter carat weight"
+            min="0.1"
+            step="0.1"
+        >
+
+        <button id="calculateBtn">
+            Calculate Price
+        </button>
+
+        <div id="priceResult"></div>
+
+    </div>
+
 </section>
 
 <!-- About Section -->
