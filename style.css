@@ -593,9 +593,99 @@ body{
     font-family: 'Montserrat', sans-serif;
     font-size: 12px;
 }
+
+/* CONTACT FORM */
+
+.contact-form {
+    max-width: 500px;
+    margin: 35px auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 15px;
+    background-color: #101110;
+    color: #F2EBDD;
+    border: 1px solid #C6A15B;
+    border-radius: 5px;
+    outline: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    box-shadow: 0 0 12px rgba(198,161,91,0.2);
+}
+
+.contact-form button {
+    cursor: pointer;
+}
+
+#formMessage {
+    font-size: 13px;
+    margin-top: 5px;
+}
+
 .header-search.active input {
     display: block;
 }
+
+/* MOBILE HAMBURGER MENU */
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: 1px solid #C6A15B;
+    color: #C6A15B;
+    font-size: 25px;
+    padding: 5px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* MOBILE SCREEN */
+
+@media (max-width: 768px) {
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .header {
+        position: relative;
+    }
+
+    .navbar {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: #101110;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 25px 0;
+        border-top: 1px solid #C6A15B;
+        z-index: 1000;
+    }
+
+    .navbar.active {
+        display: flex;
+    }
+
+}
+
+
   /* GEMORA - COMPLETE RESPONSIVE DESIGN */
 /* TABLETS AND SMALL LAPTOPS */
 @media (max-width: 1000px) {
@@ -609,6 +699,12 @@ body{
 /* MOBILE AND TABLETS */
 @media (max-width: 768px) {
     /* HEADER AND NAVBAR */
+    .navbar {
+        display: none !important;
+    }
+    .navbar.active{
+        display: flex !important;
+    }
     .logo { font-size: 30px;}
     .header-btn {padding: 9px 13px; font-size: 10px; }
     /* HERO */

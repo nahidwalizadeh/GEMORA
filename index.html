@@ -13,16 +13,26 @@
      <link rel="stylesheet" href="style.css">
 </head>
 <body>
-   <!-- Header -->
-      <header class="header">
-      <a href="#" class="logo">GEMORA <span>.</span></a>
-      <nav class="navbar">
+   
+<!-- Header -->
+<header class="header">
+
+    <a href="#" class="logo">GEMORA <span>.</span></a>
+
+    <!-- Hamburger Button -->
+    <button class="menu-toggle" id="menuToggle" type="button">
+        ☰
+    </button>
+
+    <nav class="navbar" id="navbar">
         <a href="#">Home</a>
         <a href="#collection">Collection</a>
         <a href="#pricing">Prices</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
-      </nav>
+    </nav>
+</header>
+
       <!-- <a href="#collection" class="header-btn">Explore Gems</a> -->
        <div class="header-search">
     <button id="searchToggle" type="button" aria-label="Open search">
@@ -653,15 +663,46 @@
 <section class="contact" id="contact">
     <div class="collection-heading">
         <h2>Contact <span>Us</span></h2>
+
         <p>
-    Have a question or interested in purchasing a gemstone?
-    Explore our collection and let GEMORA help you find
-    the perfect gemstone for your style.
-</p>
-<p>Discover. Choose. Own the Beauty.</p>
-        <a href="mailto:gemora2020@gmail.com" class="hero-btn btne">Email Us</a>
+            Have a question or interested in purchasing a gemstone?
+            Explore our collection and let GEMORA help you find
+            the perfect gemstone for your style.
+        </p>
+
+        <p>Discover. Choose. Own the Beauty.</p>
+
+        <!-- CONTACT FORM -->
+        <form id="contactForm" class="contact-form" novalidate>
+
+            <input
+                type="text"
+                id="contactName"
+                placeholder="Your Name"
+            >
+
+            <input
+                type="email"
+                id="contactEmail"
+                placeholder="Your Email"
+            >
+
+            <textarea
+                id="contactMessage"
+                placeholder="Your Message"
+                rows="5"
+            ></textarea>
+
+            <button type="submit" class="hero-btn btne">
+                Send Message
+            </button>
+
+            <p id="formMessage"></p>
+
+        </form>
     </div>
 </section>
+
 
 <!-- FOOTER -->
 <footer class="footer">
