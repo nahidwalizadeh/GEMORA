@@ -198,7 +198,6 @@ calculateBtn.addEventListener("click", function() {
 
         priceResult.textContent =
             "Estimated Price: $" + totalPrice.toLocaleString("en-US");
-
-    }
+  }
 
 });
