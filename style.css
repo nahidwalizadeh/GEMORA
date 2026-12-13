@@ -890,3 +890,50 @@ body{
     .menu-toggle {   width: 35px; height: 35px; font-size: 20px; }
     .header-search.active input { width: 90px !important; }
 }
+
+/* GEMORA CALCULATOR - RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .calculator {
+        display: block !important;
+        width: 100%;
+        padding: 70px 6%;
+        box-sizing: border-box;
+    }
+
+    .calculator-content {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        padding: 25px 18px;
+        box-sizing: border-box;
+    }
+
+    .calculator-content h2 {
+        font-size: 28px;
+    }
+
+    .calculator-content p {
+        font-size: 13px;
+    }
+
+    .calculator-content label {
+        font-size: 13px;
+    }
+
+    .calculator-content select,
+    .calculator-content input {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .calculator-content button {
+        max-width: 100%;
+    }
+
+    #priceResult {
+        font-size: 17px;
+        overflow-wrap: anywhere;
+    }
+}
