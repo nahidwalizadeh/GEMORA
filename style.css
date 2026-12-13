@@ -760,8 +760,8 @@ body{
     .about-story,
     .about-mission,
     .about-vision {  margin-top: 35px; padding: 24px 22px; }
- .about-ending {  font-size: 16px;  margin-top: 45px; } }
-
+ .about-ending {  font-size: 16px;  margin-top: 45px; } 
+}
 /* RESPONSIVE CONTACT AND FOOTER */
 @media (max-width: 768px) {
     .contact { padding: 80px 6%; }
@@ -778,166 +778,41 @@ body{
     .contact p {   font-size: 13px; }
     .contact .hero-btn {  padding: 14px 28px; font-size: 11px; }
     .footer .logo {  font-size: 28px; }
-    .footer .copyright {  font-size: 11px; } }
-
-
+    .footer .copyright {  font-size: 11px; }
+ }
 /* GEMORA FINAL RESPONSIVE HEADER */
-
 /* DESKTOP */
-.header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.header-actions {
-    display: flex;
-    flex-direction: row-reverse;
-    align-items: center;
-    gap: 10px;
-    flex-shrink: 0;
-}
-
-.menu-toggle {
-    display: none;
-}
-
+.header { display: flex; justify-content: space-between; align-items: center;}
+.header-actions {  display: flex; flex-direction: row-reverse; align-items: center;  gap: 10px;  flex-shrink: 0;}
+.menu-toggle { display: none;}
 /* TABLET AND MOBILE */
 @media (max-width: 768px) {
-
-    .header {
-        display: flex !important;
-        flex-direction: row;
-        justify-content: space-between;
-        align-items: center;
-        flex-wrap: nowrap;
-        width: 100%;
-        gap: 8px;
-        padding: 12px 5%;
-    }
-
-    .header .logo {
-        margin-right: auto;
-        flex-shrink: 0;
-    }
-
-    .navbar {
-        display: none !important;
-        position: absolute;
-        top: 100%;
-        left: 0;
-        width: 100%;
-        flex-direction: column;
-        align-items: center;
-        gap: 20px;
-        padding: 25px 0;
-        background-color: #101110;
-        border-top: 1px solid #C6A15B;
-        z-index: 1000;
-    }
-
-    .navbar.active {
-        display: flex !important;
-    }
-
-    .header-actions {
-        display: flex !important;
-        flex-direction: row-reverse !important;
-        align-items: center;
-        justify-content: flex-start;
-        flex-wrap: nowrap;
-        gap: 10px;
-        flex-shrink: 0;
-        width: auto;
-    }
-
-    .header-search {
-        display: flex;
-        align-items: center;
-        flex-shrink: 0;
-        margin: 0;
-    }
-
-    .header-search input {
-        width: 0 !important;
-    }
-
-    .header-search.active input {
-        width: 125px !important;
-    }
-
-    .header-search button {
-        width: 38px;
-        height: 38px;
-    }
-
-    .menu-toggle {
-        display: flex !important;
-        align-items: center;
-        justify-content: center;
-        flex-shrink: 0;
-        width: 42px;
-        height: 42px;
-        padding: 0;
-        margin: 0;
-    }
+    .header {  display: flex !important;  flex-direction: row;  justify-content: space-between;  align-items: center;  flex-wrap: nowrap;  width: 100%;  gap: 8px;  padding: 12px 5%;  }
+    .header .logo {  margin-right: auto;  flex-shrink: 0; }
+    .navbar {  display: none !important;  position: absolute;  top: 100%;  left: 0;  width: 100%;  flex-direction: column;  align-items: center;  gap: 20px;  padding: 25px 0;  background-color: #101110;  border-top: 1px solid #C6A15B; z-index: 1000;  }
+    .navbar.active {  display: flex !important; }
+    .header-actions { display: flex !important;  flex-direction: row-reverse !important; align-items: center;  justify-content: flex-start;  flex-wrap: nowrap; gap: 10px; flex-shrink: 0; width: auto;  }
+    .header-search { display: flex;  align-items: center;  flex-shrink: 0;  margin: 0; }
+    .header-search input { width: 0 !important; }
+    .header-search.active input {  width: 125px !important; }
+    .header-search button { width: 38px; height: 38px;  }
+    .menu-toggle { display: flex !important;  align-items: center;  justify-content: center; flex-shrink: 0; width: 42px;  height: 42px;  padding: 0; margin: 0; }
 }
 
 /* SMALL MOBILE */
 @media (max-width: 480px) {
-
-    .header {
-        padding: 10px 4%;
-        gap: 6px;
-    }
-
-    .header .logo {
-        font-size: 22px;
-    }
-
-    .header-actions {
-        gap: 7px;
-    }
-
-    .header-search button {
-        width: 36px;
-        height: 36px;
-    }
-
-    .menu-toggle {
-        width: 38px;
-        height: 38px;
-    }
+    .header { padding: 10px 4%;  gap: 6px; }
+    .header .logo {  font-size: 22px;  }
+    .header-actions { gap: 7px; }
+    .header-search button { width: 36px; height: 36px; }
+    .menu-toggle { width: 38px;  height: 38px; }
 }
-
 /* VERY SMALL MOBILE */
 @media (max-width: 360px) {
-
-    .header {
-        padding: 9px 3%;
-        gap: 5px;
-    }
-
-    .header .logo {
-        font-size: 19px;
-    }
-
-    .header-actions {
-        gap: 5px;
-    }
-
-    .header-search button {
-        width: 33px;
-        height: 33px;
-    }
-
-    .menu-toggle {
-        width: 35px;
-        height: 35px;
-        font-size: 20px;
-    }
-
-    .header-search.active input {
-        width: 90px !important;
-    }
+    .header { padding: 9px 3%;  gap: 5px; }
+    .header .logo { font-size: 19px;  }
+    .header-actions { gap: 5px;}
+    .header-search button { width: 33px;  height: 33px;   }
+    .menu-toggle {   width: 35px; height: 35px; font-size: 20px; }
+    .header-search.active input { width: 90px !important; }
 }
