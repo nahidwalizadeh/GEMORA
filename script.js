@@ -1,84 +1,101 @@
-// Get search input
+
+/* GEMSTONE SEARCH */
+
+// Get search elements
 const searchInput = document.getElementById("gemSearch");
+const searchToggle = document.getElementById("searchToggle");
+const searchBox = document.querySelector(".header-search");
 
-// Get all gemstone cards
-const gemCards = document.querySelectorAll("#collection .gem-grid .gem-card");
+const gemCards = document.querySelectorAll(
+    "#collection .gem-grid .gem-card"
+);
 
-// Get no results message
 const noResults = document.getElementById("noResults");
 
-// Search event
+// Search while typing
 searchInput.addEventListener("input", function() {
 
-    let searchValue = searchInput.value.toLowerCase();
+    const searchValue = searchInput.value.toLowerCase().trim();
 
     let found = false;
 
     gemCards.forEach(function(card) {
 
-        let gemName = card.querySelector("h3").textContent.toLowerCase();
+        const gemName = card.querySelector("h3").textContent.toLowerCase();
 
         if (gemName.includes(searchValue)) {
-
             card.style.display = "block";
             found = true;
-
         } else {
-
             card.style.display = "none";
-
         }
+
     });
-    if (found) {
-        noResults.style.display = "none";
-    } else {
-        noResults.style.display = "block";
-    }
+
+    noResults.style.display = found ? "none" : "block";
 
 });
-// Search icon
-const searchToggle = document.getElementById("searchToggle");
-const searchBox = document.querySelector(".header-search");
 
+// Search icon
 searchToggle.addEventListener("click", function() {
 
-    let searchValue = searchInput.value.toLowerCase().trim();
+    const searchValue = searchInput.value.toLowerCase().trim();
 
-    if (searchValue !== "") {
+    // Open search box
+    if (!searchBox.classList.contains("active")) {
 
-        let matchedCard = Array.from(gemCards).find(function(card) {
+        searchBox.classList.add("active");
+        searchInput.focus();
 
-            let gemName = card.querySelector("h3").textContent.toLowerCase();
+    }
+
+    // Close search box if empty
+    else if (searchValue === "") {
+
+        searchBox.classList.remove("active");
+
+    }
+
+    // Find gemstone
+    else {
+
+        const matchedCard = Array.from(gemCards).find(function(card) {
+
+            const gemName = card.querySelector("h3").textContent.toLowerCase();
 
             return gemName.includes(searchValue);
 
         });
+
         if (matchedCard) {
 
-    // Show all gemstone cards again
-    gemCards.forEach(function(card) {
-        card.style.display = "block";
-    });
+            matchedCard.style.display = "block";
 
-    // Hide no results message
-    noResults.style.display = "none";
+            // Show all cards
+            gemCards.forEach(function(card) {
+                card.style.display = "block";
+            });
 
-    // Go to the selected gemstone
-    matchedCard.click();
+            noResults.style.display = "none";
 
-}
+            // Open selected gemstone
+            matchedCard.click();
 
-    } else {
-
-        searchBox.classList.toggle("active");
-
-        if (searchBox.classList.contains("active")) {
-            searchInput.focus();
         }
 
     }
 
 });
+
+// Search with Enter key
+searchInput.addEventListener("keydown", function(event) {
+
+    if (event.key === "Enter") {
+        searchToggle.click();
+    }
+
+});
+
 
 // CONTACT FORM VALIDATION
 
@@ -125,9 +142,28 @@ contactForm.addEventListener("submit", function(event) {
     }
 
 });
-// MOBILE MENU
+
+/* MOBILE HAMBURGER MENU */
+
 const menuToggle = document.getElementById("menuToggle");
 const navbar = document.getElementById("navbar");
+
+// Open and close menu
 menuToggle.addEventListener("click", function() {
+
     navbar.classList.toggle("active");
+
+});
+
+// Close menu after clicking a link
+const navLinks = navbar.querySelectorAll("a");
+
+navLinks.forEach(function(link) {
+
+    link.addEventListener("click", function() {
+
+        navbar.classList.remove("active");
+
+    });
+
 });

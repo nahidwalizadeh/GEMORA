@@ -560,10 +560,18 @@ body{
 .header-search {
     display: flex;
     align-items: center;
-    gap: 10px;
+    justify-content: flex-end;
+    gap: 8px;
     position: relative;
-}
+    flex-shrink: 0;
 
+}
+.header-search.active input {
+    width: 170px;
+    opacity: 1;
+    padding: 10px;
+    border: 1px solid #C6A15B;
+}
 .header-search button {
     background: transparent;
     border: 1px solid #C6A15B;
@@ -571,9 +579,12 @@ body{
     width: 40px;
     height: 40px;
     border-radius: 50%;
-    font-size: 24px;
+    font-size: 25px;
     cursor: pointer;
-    transition: 0.3s;
+display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
 }
 
 .header-search button:hover {
@@ -582,16 +593,14 @@ body{
 }
 
 .header-search input {
-    display: none;
-    width: 190px;
-    padding: 10px 12px;
-    background-color: #101110;
+    width: 0px;
+    opacity: 0;
+    padding: 10px 0px;
+    background-color: #1a1b19;
     color: #F2EBDD;
-    border: 1px solid #C6A15B;
-    border-radius: 5px;
+    border: none;
     outline: none;
-    font-family: 'Montserrat', sans-serif;
-    font-size: 12px;
+    transition: 0.3s ease;
 }
 
 /* CONTACT FORM */
@@ -700,12 +709,14 @@ body{
 @media (max-width: 768px) {
     /* HEADER AND NAVBAR */
     .navbar {
-        display: none !important;
-    }
-    .navbar.active{
-        display: flex !important;
-    }
-    .logo { font-size: 30px;}
+        display: none !important; position: absolute; top: 100%; left: 0; width: 100%; background-color: #101110; flex-direction: column; align-items: center; gap: 20px; padding: 25px 0; border-top: 1px solid #C6A15B; z-index: 1000; }
+    .header{ display: flex; justify-content: space-between; align-items: center; flex-wrap: nowrap; padding: 12px 5%; gap: 12px; position:fixed; }
+    .menu-toggle { display: block; margin-left: auto; }
+    .navbar.active{  display: flex !important;}
+    .header-search input{ width: 150px; }
+    .header-search button{ width: 38px; height: 38px; }
+    .header-search{ position:absolute; right:75px; top:50%; margin:0; transform: translateY(-50%); }
+    .logo { font-size: 28px;}
     .header-btn {padding: 9px 13px; font-size: 10px; }
     /* HERO */
     .hero {min-height: 90vh; padding: 180px 6% 70px; }
@@ -733,8 +744,9 @@ body{
 }
 /* SMALL MOBILE PHONES */
 @media (max-width: 480px) {
-    .header { padding: 12px 4%; gap: 10px;}
-    .logo { font-size: 25px;  letter-spacing: 2px; }
+    .header { padding: 12px 4%; gap: 8px;}
+    .header-search input{ width: 120px; }
+    .logo { font-size: 23px;  }
     .navbar { gap: 13px; }
     .navbar a { font-size: 10px;}
     .header-btn { padding: 8px 10px;   font-size: 9px; }
