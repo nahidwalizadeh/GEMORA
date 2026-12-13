@@ -2,7 +2,7 @@
 const searchInput = document.getElementById("gemSearch");
 
 // Get all gemstone cards
-const gemCards = document.querySelectorAll(".gem-grid .gem-card");
+const gemCards = document.querySelectorAll("#collection .gem-grid .gem-card");
 
 // Get no results message
 const noResults = document.getElementById("noResults");
@@ -28,13 +28,54 @@ searchInput.addEventListener("input", function() {
             card.style.display = "none";
 
         }
-
     });
-
     if (found) {
         noResults.style.display = "none";
     } else {
         noResults.style.display = "block";
+    }
+
+});
+// Search icon
+const searchToggle = document.getElementById("searchToggle");
+const searchBox = document.querySelector(".header-search");
+
+searchToggle.addEventListener("click", function() {
+
+    let searchValue = searchInput.value.toLowerCase().trim();
+
+    if (searchValue !== "") {
+
+        let matchedCard = Array.from(gemCards).find(function(card) {
+
+            let gemName = card.querySelector("h3").textContent.toLowerCase();
+
+            return gemName.includes(searchValue);
+
+        });
+        if (matchedCard) {
+
+    // Show all gemstone cards again
+    gemCards.forEach(function(card) {
+        card.style.display = "block";
+    });
+
+    // Hide no results message
+    noResults.style.display = "none";
+
+    // Go to the selected gemstone
+    matchedCard.click();
+
+}
+
+    } else {
+
+        searchBox.classList.toggle("active");
+
+        if (searchBox.classList.contains("active")) {
+            searchInput.focus();
+        }
+
     }
 
 });

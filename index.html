@@ -12,7 +12,6 @@
      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap">
      <link rel="stylesheet" href="style.css">
 </head>
-<script src="script.js"></script>
 <body>
    <!-- Header -->
       <header class="header">
@@ -24,7 +23,18 @@
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
       </nav>
-      <a href="#collection" class="header-btn">Explore Gems</a>
+      <!-- <a href="#collection" class="header-btn">Explore Gems</a> -->
+       <div class="header-search">
+    <button id="searchToggle" type="button" aria-label="Open search">
+        ⌕
+    </button>
+
+    <input
+        type="text"
+        id="gemSearch"
+        placeholder="Search gemstones..."
+    >
+</div>
       </header>
       <!-- herosection -->
       <section class="hero">
@@ -51,23 +61,16 @@
             Discover the natural beauty and timeless elegance of the world's most fascinating gemstones.
           </p>
         </div>
-        <div class="gem-search">
-    <input
-        type="text"
-        id="gemSearch"
-        placeholder="Search for a gemstone..."
-    >
     <p id="noResults">
         No gemstone found!
     </p>
-</div>
          <div class="gem-grid">
           <a href="#emerald"   class="gem-card">
             <img src="./images/emerals rough.jpg" alt="Emerald">
             <div class="gem-info">
               <h3>Emerald</h3>
               <p>A symbol of beauty, nature and renewal.</p>
-            </div>
+       3     </div>
         </a>
           <a href="#ruby"     class="gem-card" >
             <img src="./images/ruby rough.jpg" alt="Ruby">
@@ -668,5 +671,6 @@
         © 2026 GEMORA. All Rights Reserved.
     </p>
 </footer>
+<script src="script.js"></script>
 </body>
 </html>

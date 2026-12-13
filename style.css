@@ -555,6 +555,48 @@ body{
     margin-top: 20px;
     font-size: 13px;
 }
+/* HEADER SEARCH */
+
+.header-search {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    position: relative;
+}
+
+.header-search button {
+    background: transparent;
+    border: 1px solid #C6A15B;
+    color: #C6A15B;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    font-size: 24px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.header-search button:hover {
+    background-color: #C6A15B;
+    color: #101110;
+}
+
+.header-search input {
+    display: none;
+    width: 190px;
+    padding: 10px 12px;
+    background-color: #101110;
+    color: #F2EBDD;
+    border: 1px solid #C6A15B;
+    border-radius: 5px;
+    outline: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+}
+
+.header-search.active input {
+    display: block;
+}
   /* GEMORA - COMPLETE RESPONSIVE DESIGN */
 /* TABLETS AND SMALL LAPTOPS */
 @media (max-width: 1000px) {
