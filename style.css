@@ -14,7 +14,7 @@ body{
 }
 /* header */
 .header{
-    width:1 00%;
+    width:100%;
     padding: 28px 8%;
     display: flex;
     justify-content: space-between;
