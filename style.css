@@ -407,7 +407,6 @@ body{
     max-width: 750px;
     margin: 0 auto;
 }
-
 .contact h2 {
     font-family: 'Playfair Display', serif;
     font-size: 52px;
@@ -527,13 +526,11 @@ body{
     color:#89857d
 }
 /* GEMSTONE SEARCH */
-
 .gem-search {
     max-width: 500px;
     margin: 0 auto 40px;
     text-align: center;
 }
-
 .gem-search input {
     width: 100%;
     padding: 16px 20px;
@@ -545,27 +542,22 @@ body{
     outline: none;
     font-family: 'Montserrat', sans-serif;
 }
-
 .gem-search input:focus {
     box-shadow: 0 0 12px rgba(198,161,91,0.2);
 }
-
 #noResults {
     display: none;
     color: #C6A15B;
     margin-top: 20px;
     font-size: 13px;
 }
-
 /* HEADER SEARCH */
-
 .header-search {
     display: flex;
     align-items: center;
     gap: 8px;
     flex-shrink: 0;
 }
-
 .header-search button {
     background: transparent;
     border: 1px solid #C6A15B;
@@ -579,12 +571,10 @@ body{
     align-items: center;
     justify-content: center;
 }
-
 .header-search button:hover {
     background-color: #C6A15B;
     color: #101110;
 }
-
 .header-search input {
     width: 0;
     opacity: 0;
@@ -595,7 +585,6 @@ body{
     outline: none;
     transition: 0.3s ease;
 }
-
 .header-search.active input {
     width: 170px;
     opacity: 1;
@@ -609,9 +598,7 @@ body{
     flex-shrink: 0;
     flex-direction: row-reverse !important;
 }
-
 /* MOBILE HAMBURGER MENU */
-
 .menu-toggle {
     display: none;
     background: transparent;
@@ -622,15 +609,12 @@ body{
     border-radius: 5px;
     cursor: pointer;
 }
-
 /* GEMORA - PRICE CALCULATOR */
-
 .calculator {
     padding: 100px 8%;
     background: #101110;
     text-align: center;
 }
-
 .calculator-content {
     max-width: 600px;
     margin: auto;
@@ -639,26 +623,22 @@ body{
     border: 1px solid #C6A15B;
     border-radius: 12px;
 }
-
 .calculator-content h2 {
     color: #C6A15B;
     font-size: 36px;
     margin-bottom: 15px;
 }
-
 .calculator-content p {
     color: #C4C1B8;
     margin-bottom: 35px;
     line-height: 1.7;
 }
-
 .calculator-content label {
     display: block;
     text-align: left;
     color: #F2EBDD;
     margin: 20px 0 10px;
 }
-
 .calculator-content select,
 .calculator-content input {
     width: 100%;
@@ -670,12 +650,10 @@ body{
     font-size: 15px;
     outline: none;
 }
-
 .calculator-content select:focus,
 .calculator-content input:focus {
     border-color: #C6A15B;
 }
-
 .calculator-content button {
     margin-top: 30px;
     padding: 14px 30px;
@@ -688,20 +666,16 @@ body{
     cursor: pointer;
     transition: 0.3s;
 }
-
 .calculator-content button:hover {
     background: #F2D18B;
     transform: translateY(-3px);
 }
-
 #priceResult {
     margin-top: 25px;
     color: #C6A15B;
     font-size: 20px;
     font-weight: bold;
 }
-
-
 /* CONTACT FORM */
 .contact-form {
     max-width: 500px;
@@ -890,50 +864,15 @@ body{
     .menu-toggle {   width: 35px; height: 35px; font-size: 20px; }
     .header-search.active input { width: 90px !important; }
 }
-
 /* GEMORA CALCULATOR - RESPONSIVE */
-
 @media (max-width: 768px) {
-
-    .calculator {
-        display: block !important;
-        width: 100%;
-        padding: 70px 6%;
-        box-sizing: border-box;
-    }
-
-    .calculator-content {
-        display: block;
-        width: 100%;
-        max-width: 100%;
-        padding: 25px 18px;
-        box-sizing: border-box;
-    }
-
-    .calculator-content h2 {
-        font-size: 28px;
-    }
-
-    .calculator-content p {
-        font-size: 13px;
-    }
-
-    .calculator-content label {
-        font-size: 13px;
-    }
-
+    .calculator {   display: block !important;  width: 100%;  padding: 70px 6%;  box-sizing: border-box; }
+    .calculator-content { display: block; width: 100%;    max-width: 100%;  padding: 25px 18px;  box-sizing: border-box;  }
+    .calculator-content h2 { font-size: 28px;  }
+    .calculator-content p {  font-size: 13px; }
+    .calculator-content label {  font-size: 13px; }
     .calculator-content select,
-    .calculator-content input {
-        width: 100%;
-        box-sizing: border-box;
-    }
-
-    .calculator-content button {
-        max-width: 100%;
-    }
-
-    #priceResult {
-        font-size: 17px;
-        overflow-wrap: anywhere;
-    }
+    .calculator-content input {  width: 100%;  box-sizing: border-box; }
+    .calculator-content button {  max-width: 100%; }
+    #priceResult {  font-size: 17px;  overflow-wrap: anywhere; }
 }
